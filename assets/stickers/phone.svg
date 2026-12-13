@@ -1,7 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-labelledby="t"><title id="t">Student mobile app sticker</title>
-<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#9B85DF"/><stop offset="1" stop-color="#594392"/></linearGradient><linearGradient id="scr" x2="0" y2="1"><stop stop-color="#E5D9FF"/><stop offset="1" stop-color="#BCD9F3"/></linearGradient></defs>
-<circle cx="64" cy="64" r="58" fill="#8B70D8" fill-opacity=".16" stroke="#BCA9F5" stroke-width="2"/><circle cx="64" cy="64" r="48" fill="url(#bg)"/>
-<rect x="42" y="23" width="44" height="82" rx="9" fill="#30235F" stroke="#E2D8FF" stroke-width="3"/><rect x="47" y="33" width="34" height="58" rx="4" fill="url(#scr)"/>
-<circle cx="64" cy="98" r="3" fill="#D6B96E"/><path d="M53 46h22M53 55h16M53 67h20" stroke="#7960BC" stroke-width="3" stroke-linecap="round"/><circle cx="75" cy="67" r="3" fill="#F2D680"><animate attributeName="r" values="2;4;2" dur="1.5s" repeatCount="indefinite"/></circle>
-<path d="M35 40l3 3 5-6" fill="none" stroke="#D6B96E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><animate attributeName="opacity" values=".4;1;.4" dur="2s" repeatCount="indefinite"/></path>
-</svg>

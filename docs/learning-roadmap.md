@@ -1,18 +1,18 @@
 # Learning roadmap
 
-This roadmap suggests practical next steps based on topics represented in the public repositories. It describes future study, not completed courses or qualifications.
+This roadmap suggests practical next steps based on topics represented in public repositories. It records future study rather than completed courses or qualifications.
 
 ## Programming practice
 
-Continue with short exercises in C#, Python, and JavaScript. Practice functions, data structures, validation, error handling, and small automated tests.
+Continue with small exercises in C#, Python, and JavaScript. Practice functions, collections, validation, error handling, and simple tests.
 
 ## Application structure
 
-Study separation of concerns, data validation, interface flows, and the three-tier structure named in the library project. Document which functions are implemented and which remain planned.
+Study separation of concerns, data validation, interface flows, and the three-tier structure described in the library project. Record which features are implemented and which remain planned.
 
 ## Database practice
 
-Practice relational data modeling, SQL queries, safe data access, and database testing. Keep sample data fictional and avoid committing credentials.
+Practice relational data modeling, SQL queries, safe data access, and database testing. Use fictional sample data and keep credentials out of repositories.
 
 ## Web and learning experiences
 
@@ -20,8 +20,8 @@ Improve semantic HTML, responsive CSS, keyboard navigation, readable contrast, a
 
 ## Mobile application planning
 
-For My Uni Diary, validate course, assignment, deadline, and file workflows before presenting the concept as a completed application.
+For My Uni Diary, validate the course, assignment, deadline, and file workflows before presenting the concept as a completed application.
 
-## Project documentation
+## Documentation
 
-For each repository, maintain a short description of its goal, technologies, implemented features, limitations, and next steps. Keep planned features separate from working functionality.
+For each repository, maintain a short explanation of its goal, technologies, implemented features, limitations, and next steps. Keep planned features distinct from working functionality.

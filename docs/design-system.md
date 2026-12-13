@@ -1,29 +1,24 @@
 # Academic profile design system
 
-## Visual direction
+## Direction
 
-The profile uses a university-inspired visual language with a lilac-violet gradient, soft blue accents, warm gold details, and illustrated study stickers. Its composition is distinct from the reference profile: the header uses a glowing frame and moving orbiting spheres, while the content uses academic project tables and technology marks.
+A restrained academic identity with a violet and navy gradient, lavender and blue support colors, and a small muted-gold accent. The layout uses clear headings, roomy spacing, and project cards. It avoids pink, excessive decoration, and playful sticker styling.
 
 ## Palette
 
 | Role | Color | Hex |
 |---|---|---|
-| Gradient start | Violet | `#4A2A91` |
-| Gradient middle | Purple | `#7254C8` |
-| Gradient light | Lavender | `#B7A2E6` |
-| Accent | Bright violet | `#8C67F2` |
-| Supporting accent | Calm blue | `#8CB3E8` |
-| Highlight | Soft gold | `#D6B96E` |
-| Text | Light lavender | `#F3EEFF` |
+| Navy | Base | `#182238` |
+| Violet | Main accent | `#6652A3` |
+| Lavender | Light accent | `#B7A9D8` |
+| Blue | Supporting accent | `#8FA9C8` |
+| Muted gold | Highlight | `#C8A96B` |
+| Light text | On dark artwork | `#F2F0F7` |
 
-## Motion
+## Motion and assets
 
-The header frame has a slowly traveling violet highlight. Small spheres move along orbital paths, and a few dots pulse gently. Sticker icons use short, subtle movements such as a page shimmer, a glowing idea, or a small wave. Motion is decorative; all project information remains readable in text.
+The banner uses a thin moving edge and two restrained light points. Project cards use compact line illustrations without repeated animated stickers. Technology logos appear in a clean strip at the end of the profile.
 
-## Icons
+## GitHub display behavior
 
-Project and interest icons are locally stored SVG stickers so the profile remains consistent. Technology logos are shown at the end using the same style of logo strip used in the reference profile. The displayed tools are tied to public repositories and learning resources.
-
-## GitHub display limitation
-
-GitHub controls the README page background through the viewer's selected theme. The profile cannot force the entire GitHub page to use a particular background color. The banner, animated dividers, stickers, and table panels use the requested purple palette.
+GitHub controls the page background according to the viewer's theme. A README cannot set the background for the whole profile page. The banner and project-card SVGs carry the approved color palette inside the image itself.

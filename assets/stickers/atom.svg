@@ -1,8 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-labelledby="t"><title id="t">Physics Lab atom sticker</title>
-<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#967DDE"/><stop offset="1" stop-color="#4D387F"/></linearGradient><radialGradient id="n"><stop stop-color="#F8E7A9"/><stop offset="1" stop-color="#D2AF56"/></radialGradient></defs>
-<circle cx="64" cy="64" r="58" fill="#8B70D8" fill-opacity=".16" stroke="#BCA9F5" stroke-width="2"/><circle cx="64" cy="64" r="48" fill="url(#bg)"/>
-<g fill="none" stroke="#D8CEFF" stroke-width="2.3"><ellipse cx="64" cy="64" rx="34" ry="13"/><ellipse cx="64" cy="64" rx="34" ry="13" transform="rotate(60 64 64)"/><ellipse cx="64" cy="64" rx="34" ry="13" transform="rotate(120 64 64)"/></g>
-<circle cx="64" cy="64" r="8" fill="url(#n)"/>
-<circle r="4.5" fill="#BDE3FF"><animateMotion dur="3.5s" repeatCount="indefinite" path="M30 64a34 13 0 1 0 68 0a34 13 0 1 0-68 0"/></circle>
-<circle r="4" fill="#F0D98D"><animateMotion dur="4.7s" repeatCount="indefinite" path="M64 30a13 34 60 1 0 0 68a13 34 60 1 0 0-0-68"/></circle>
-</svg>

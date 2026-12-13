@@ -1,8 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-labelledby="t"><title id="t">Waving hand sticker</title>
-<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#8C70D8"/><stop offset="1" stop-color="#59409A"/></linearGradient><linearGradient id="skin" x2="0" y2="1"><stop stop-color="#FFE9B7"/><stop offset="1" stop-color="#D6B96E"/></linearGradient></defs>
-<circle cx="64" cy="64" r="58" fill="#EAE2FF" fill-opacity=".16" stroke="#BCA9F5" stroke-width="2"/><circle cx="64" cy="64" r="48" fill="url(#bg)"/>
-<g transform-origin="64px 72px"><animateTransform attributeName="transform" type="rotate" values="-7 64 72;8 64 72;-7 64 72" dur="2.2s" repeatCount="indefinite"/>
-<path d="M46 91c-5-3-8-9-7-16l3-17c.5-4 6-4 7 0l1 8V37c0-5 7-5 8 0l1 23V30c0-5 8-5 8 0v30l1-18c1-5 8-4 8 1v22l2-12c2-6 9-4 8 2l-2 25c-1 10-7 17-18 18l-10 1c-7 0-13-3-18-8z" fill="url(#skin)" stroke="#F8EBD2" stroke-width="2" stroke-linejoin="round"/>
-</g><path d="M29 42l4-5m60 8 6-3m-62 42-6 3" stroke="#F1D782" stroke-width="3" stroke-linecap="round"><animate attributeName="opacity" values=".4;1;.4" dur="1.6s" repeatCount="indefinite"/></path>
-<path d="M31 26l2 5 5 2-5 2-2 5-2-5-5-2 5-2z" fill="#F4DB8F"><animate attributeName="opacity" values=".55;1;.55" dur="1.4s" repeatCount="indefinite"/></path>
-</svg>

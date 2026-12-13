@@ -1,7 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-labelledby="t"><title id="t">Study book sticker</title>
-<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#9A83DF"/><stop offset="1" stop-color="#59418E"/></linearGradient><linearGradient id="page" x2="0" y2="1"><stop stop-color="#FFF4CF"/><stop offset="1" stop-color="#D8C7F3"/></linearGradient></defs>
-<circle cx="64" cy="64" r="58" fill="#8B70D8" fill-opacity=".16" stroke="#BCA9F5" stroke-width="2"/><circle cx="64" cy="64" r="48" fill="url(#bg)"/>
-<path d="M29 42q18-8 35 3 17-11 35-3v43q-18-7-35 4-17-11-35-4z" fill="url(#page)" stroke="#F5EBD3" stroke-width="2" stroke-linejoin="round"/><path d="M64 45v43M38 52q11-4 19 1m-19 7q11-4 19 1m33-9q-5-2-11 0m11 8q-5-2-11 0" fill="none" stroke="#8B78B8" stroke-width="2" stroke-linecap="round"/>
-<path d="M87 40v16l5-4 5 4V40" fill="#D6B96E"><animate attributeName="opacity" values=".6;1;.6" dur="1.9s" repeatCount="indefinite"/></path>
-<path d="M22 33l2 4 4 2-4 2-2 4-2-4-4-2 4-2z" fill="#BFE1FF"><animate attributeName="opacity" values=".45;1;.45" dur="1.6s" repeatCount="indefinite"/></path>
-</svg>

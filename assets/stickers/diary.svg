@@ -1,7 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-labelledby="t"><title id="t">My Uni Diary concept sticker</title>
-<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#967DDE"/><stop offset="1" stop-color="#4C367D"/></linearGradient><linearGradient id="paper" x2="0" y2="1"><stop stop-color="#FFF6D8"/><stop offset="1" stop-color="#D8C9F1"/></linearGradient></defs>
-<circle cx="64" cy="64" r="58" fill="#8B70D8" fill-opacity=".16" stroke="#BCA9F5" stroke-width="2"/><circle cx="64" cy="64" r="48" fill="url(#bg)"/>
-<rect x="34" y="31" width="60" height="69" rx="8" fill="url(#paper)" stroke="#EEE4FF" stroke-width="3"/><path d="M46 27v12m36-12v12" stroke="#D6B96E" stroke-width="4" stroke-linecap="round"/><path d="M34 47h60" stroke="#9077C7" stroke-width="3"/><path d="M47 59h33m-33 10h23m-23 10h31" stroke="#9D8AC4" stroke-width="3" stroke-linecap="round"/>
-<rect x="75" y="73" width="7" height="7" rx="2" fill="#D6B96E"><animate attributeName="opacity" values=".4;1;.4" dur="1.8s" repeatCount="indefinite"/></rect>
-<path d="M96 33l3 6 6 2-6 3-3 6-3-6-6-3 6-2z" fill="#BFE1FF"><animate attributeName="opacity" values=".4;1;.4" dur="1.7s" repeatCount="indefinite"/></path>
-</svg>
