@@ -17,11 +17,11 @@ An animated academic profile with the same section rhythm as the selected refere
 
 ## Motion and assets
 
-The banner, orbit, route, signals, stickers, and closing signature use self-contained SVG motion. The profile places technology logos at the end and links only to Shahd-owned public project repositories.
+The banner, orbit, signals, stickers, and closing signature use self-contained SVG motion. The banner uses slower wave, particle, and orbit timing. The profile places technology logos at the end and links only to Shahd-owned public project repositories.
 
 ## Section order
 
-Banner, badges, typing greeting, orbit, route, About Me, profile signals, interest stickers, featured project, toolkit, project portfolio, work steps, direction, expandable note, contact links, closing graphic, and technology logos.
+Banner, badges, typing greeting, orbit, About Me, profile signals, interest stickers, featured project, toolkit, project portfolio, work steps, direction, expandable note, contact links, closing graphic, and technology logos.
 
 ## GitHub display behavior
 

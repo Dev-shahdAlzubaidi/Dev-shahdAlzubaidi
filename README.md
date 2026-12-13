@@ -14,8 +14,6 @@
 
 <p align="center"><img src="assets/shahd-constellation.svg" alt="Shahd's animated academic technology orbit" width="100%" /></p>
 
-<p align="center"><img src="assets/profile-route.svg" alt="Shahd's animated learning and building route" width="100%" /></p>
-
 ## About Me
 
 I am an Information Technology student who enjoys turning practical ideas into clear, usable software. My public project is a campus library management system built with C#, Windows Forms, and SQL Server.
