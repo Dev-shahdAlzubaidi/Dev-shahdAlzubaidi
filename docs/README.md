@@ -1,6 +1,7 @@
-# Documentation
+# Portfolio documentation
 
-- [Academic profile and design system](academic-profile.md)
+- [Academic profile and visual identity](academic-profile.md)
+- [Design system](design-system.md)
 - [Learning roadmap](learning-roadmap.md)
 - [Project index](../PROJECTS.md)
-- [CV](../RESUME.md)
+- [English CV](../RESUME.md)

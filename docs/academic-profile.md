@@ -1,30 +1,29 @@
 # Academic profile
 
-## Focus
+## Profile
 
-Eng-shahdAlzubaidi is an Information Technology student with interests in web development, mobile application ideas, and digital learning tools. The portfolio combines a campus-oriented library project, educational web work, student-focused application concepts, and programming notes.
+Eng-shahdAlzubaidi is an Information Technology student interested in web development, mobile application ideas, and digital learning tools. The portfolio brings together software projects, concepts, and learning resources.
 
-## Design system
+## Visual identity
 
-The visual identity uses a dark academic palette with restrained violet, blue, and gold accents:
+The palette centers on a violet gradient with lavender, calm blue, and soft gold accents. The current system is described in [design-system.md](design-system.md).
 
 | Role | Color | Hex |
 |---|---|---|
-| Main background | Near-black | `#07090F` |
-| Surface | Deep charcoal | `#0B0E16` |
-| Violet accent | Muted violet | `#9183D5` |
-| Blue accent | Soft academic blue | `#7FA9D9` |
-| Highlight | Soft gold | `#C8AD6C` |
-| Main text | Cool light gray | `#EDF1F7` |
-
-The design favors subtle orbital motion, thin grid lines, academic project marks, and clear tables.
+| Violet gradient start | Violet | `#4A2A91` |
+| Gradient middle | Purple | `#7254C8` |
+| Gradient light | Lavender | `#B7A2E6` |
+| Moving edge | Bright violet | `#8C67F2` |
+| Supporting accent | Calm blue | `#8CB3E8` |
+| Highlight | Soft gold | `#D6B96E` |
 
 ## Motion and accessibility
 
-The SVG artwork uses small, slow pulses and orbiting points. Motion is decorative and does not carry essential information. Each image includes descriptive text for screen readers. Static project descriptions remain available in the Markdown files.
+The locally stored SVG artwork uses gentle orbiting points, small pulses, and moving highlights. Each image has descriptive alternative text in its Markdown placement. Essential profile and project information remains available as text.
 
 ## Profile links
 
 - [GitHub profile](https://github.com/Dev-shahdAlzubaidi)
 - [Project index](../PROJECTS.md)
-- [CV](../RESUME.md)
+- [English CV](../RESUME.md)
+- [Learning roadmap](learning-roadmap.md)

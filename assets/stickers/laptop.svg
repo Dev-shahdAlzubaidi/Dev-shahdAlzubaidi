@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-labelledby="t"><title id="t">Web project laptop sticker</title>
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#9A83DF"/><stop offset="1" stop-color="#55408F"/></linearGradient><linearGradient id="screen" x2="1" y2="1"><stop stop-color="#BDE0FF"/><stop offset="1" stop-color="#A895E6"/></linearGradient></defs>
+<circle cx="64" cy="64" r="58" fill="#8B70D8" fill-opacity=".16" stroke="#BCA9F5" stroke-width="2"/><circle cx="64" cy="64" r="48" fill="url(#bg)"/>
+<rect x="30" y="32" width="68" height="48" rx="6" fill="#30235F" stroke="#D8CCFF" stroke-width="3"/><rect x="36" y="38" width="56" height="36" rx="3" fill="url(#screen)"/>
+<path d="M25 85h78l-7 9H32z" fill="#E7DFFF" stroke="#CDBBFF" stroke-width="2" stroke-linejoin="round"/><path d="M50 86h28" stroke="#8A70D1" stroke-width="2" stroke-linecap="round"/>
+<path d="M48 50l-6 6 6 6m15-12 6 6-6 6m12 1 5-15" fill="none" stroke="#594596" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><animate attributeName="opacity" values=".55;1;.55" dur="2s" repeatCount="indefinite"/></path>
+<circle cx="92" cy="32" r="5" fill="#F0D98D"><animate attributeName="r" values="4;6;4" dur="1.8s" repeatCount="indefinite"/></circle>
+</svg>

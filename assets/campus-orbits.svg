@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 160" role="img" aria-labelledby="t d">
+<title id="t">Campus learning orbits</title><desc id="d">A gentle moving orbit illustration with violet, blue, and gold spheres.</desc>
+<defs><linearGradient id="line" x1="0" x2="1"><stop stop-color="#8C67F2"/><stop offset=".52" stop-color="#B5A4E5"/><stop offset="1" stop-color="#D6B96E"/></linearGradient><radialGradient id="v"><stop stop-color="#E9DFFF"/><stop offset="1" stop-color="#7F61D2"/></radialGradient><radialGradient id="b"><stop stop-color="#E2F2FF"/><stop offset="1" stop-color="#7FA9DF"/></radialGradient></defs>
+<path d="M80 80 C215 10 345 150 480 80 S745 10 880 80" fill="none" stroke="url(#line)" stroke-opacity=".6" stroke-width="2"/>
+<path d="M80 80 C215 150 345 10 480 80 S745 150 880 80" fill="none" stroke="#AD9BE4" stroke-opacity=".32" stroke-width="1.5" stroke-dasharray="5 8"/>
+<circle cx="140" cy="80" r="25" fill="url(#v)"/><circle cx="480" cy="80" r="30" fill="url(#b)"/><circle cx="820" cy="80" r="25" fill="url(#v)"/>
+<circle cx="140" cy="80" r="35" fill="none" stroke="#A48BE9" stroke-opacity=".38"/><circle cx="480" cy="80" r="42" fill="none" stroke="#8DB5E9" stroke-opacity=".35"/><circle cx="820" cy="80" r="35" fill="none" stroke="#A48BE9" stroke-opacity=".38"/>
+<circle r="6" fill="#F0D98D"><animateMotion dur="8s" repeatCount="indefinite" path="M80 80 C215 10 345 150 480 80 S745 10 880 80"/></circle>
+<circle r="5" fill="#D9D0FF"><animateMotion dur="10s" repeatCount="indefinite" path="M880 80 C745 150 615 10 480 80 S215 150 80 80"/></circle>
+<circle cx="140" cy="80" r="42" fill="none" stroke="#BBA9F2" stroke-opacity=".65" stroke-dasharray="3 11"><animateTransform attributeName="transform" type="rotate" from="0 140 80" to="360 140 80" dur="19s" repeatCount="indefinite"/></circle>
+<circle cx="820" cy="80" r="42" fill="none" stroke="#BBA9F2" stroke-opacity=".65" stroke-dasharray="3 11"><animateTransform attributeName="transform" type="rotate" from="360 820 80" to="0 820 80" dur="22s" repeatCount="indefinite"/></circle>
+</svg>

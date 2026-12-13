@@ -1,90 +1,79 @@
 <div align="center">
-  <img src="assets/academic-banner.svg" alt="Eng-shahdAlzubaidi — dark academic technology portfolio" width="100%" />
+  <img src="assets/academic-banner.svg" alt="Eng-shahdAlzubaidi — violet academic technology portfolio" width="100%" />
   <br />
-  <img src="assets/icons/csharp.svg" width="48" alt="C sharp" />
-  <img src="assets/icons/html.svg" width="48" alt="HTML" />
-  <img src="assets/icons/css.svg" width="48" alt="CSS" />
-  <img src="assets/icons/javascript.svg" width="48" alt="JavaScript" />
-  <img src="assets/icons/python.svg" width="48" alt="Python" />
-  <img src="assets/icons/dart.svg" width="48" alt="Dart" />
-  <img src="assets/icons/sql-server.svg" width="48" alt="SQL Server" />
+  <img src="https://readme-typing-svg.demolab.com?font=Quicksand&weight=600&size=20&duration=3200&pause=900&color=7C6CF2&center=true&vCenter=true&width=760&lines=Hello%2C+I%27m+Eng-shahdAlzubaidi;Information+Technology+Student;Web+and+Mobile+Development;Learning%2C+building%2C+and+growing" alt="Animated greeting: Hello, I'm Eng-shahdAlzubaidi — Information Technology Student" />
   <br />
-  <sub>Information Technology · Academic Portfolio · Project-Based Learning</sub>
+  <img src="assets/campus-orbits.svg" alt="Animated academic orbit with study and project markers" width="94%" />
 </div>
 
-<p align="center"><img src="assets/animated-divider.svg" alt="Animated violet, blue, and gold divider" width="100%" /></p>
+<p align="center"><img src="assets/animated-divider.svg" alt="Glowing violet divider" width="100%" /></p>
 
-## 01 / Academic profile
+## Hello and welcome
 
-I am an **Information Technology student** interested in web development, mobile application concepts, and digital learning tools. My portfolio brings together software projects, early-stage concepts, and learning resources.
+<img src="assets/stickers/hand-wave.svg" width="54" align="left" alt="Animated waving hand sticker" />
 
-I value clear structure, useful features, and visual design that helps people understand what a project does.
+I am an **Information Technology student** interested in web development, mobile application ideas, and digital learning tools. This profile brings together my projects, study notes, and early-stage concepts in one academic portfolio.
 
-## 02 / Areas of focus
+I like turning a clear problem into a useful project, then refining its structure and visual details as I learn.
+
+<br clear="left" />
+
+## Academic interests
 
 <table>
   <tr>
-    <td width="50%" bgcolor="#0b0e16" valign="top"><img src="assets/icons/academic.svg" width="44" alt="Academic work" /><br /><strong>Academic systems</strong><br /><sub>Tools for learning, student workflows, and organized information.</sub></td>
-    <td width="50%" bgcolor="#0b0e16" valign="top"><img src="assets/icons/html.svg" width="44" alt="Web development" /><br /><strong>Web experiences</strong><br /><sub>Interactive educational content, responsive layouts, and bilingual learning projects.</sub></td>
+    <td width="50%" bgcolor="#38256E" valign="top"><img src="assets/stickers/laptop.svg" width="54" alt="Animated web project sticker" /><br /><strong>Web experiences</strong><br /><sub>Responsive educational pages and interactive learning activities.</sub></td>
+    <td width="50%" bgcolor="#38256E" valign="top"><img src="assets/stickers/phone.svg" width="54" alt="Animated mobile app sticker" /><br /><strong>Mobile ideas</strong><br /><sub>Student-focused concepts for courses, tasks, and daily progress.</sub></td>
   </tr>
   <tr>
-    <td width="50%" bgcolor="#0b0e16" valign="top"><img src="assets/icons/dart.svg" width="44" alt="Mobile application concepts" /><br /><strong>Mobile concepts</strong><br /><sub>Student-focused application planning with Dart and Flutter.</sub></td>
-    <td width="50%" bgcolor="#0b0e16" valign="top"><img src="assets/icons/python-notes.svg" width="44" alt="Programming fundamentals" /><br /><strong>Programming foundations</strong><br /><sub>Python notes, examples, and structured practice.</sub></td>
+    <td width="50%" bgcolor="#38256E" valign="top"><img src="assets/stickers/book.svg" width="54" alt="Animated study book sticker" /><br /><strong>Learning tools</strong><br /><sub>Small projects and notes that make technical topics easier to explore.</sub></td>
+    <td width="50%" bgcolor="#38256E" valign="top"><img src="assets/stickers/lightbulb.svg" width="54" alt="Animated idea sticker" /><br /><strong>Thoughtful interfaces</strong><br /><sub>Clear layouts, useful feedback, and a calm violet visual identity.</sub></td>
   </tr>
 </table>
 
-## 03 / Technologies represented in my repositories
-
-The icons below link to technologies visible in my public projects or learning resources. Planned projects are labeled as concepts rather than completed applications.
-
-| Icon | Technology | Context |
-|:---:|---|---|
-| <img src="assets/icons/csharp.svg" width="42" alt="C sharp" /> | **C#** | Library system and Windows Forms projects |
-| <img src="assets/icons/html.svg" width="42" alt="HTML" /> <img src="assets/icons/css.svg" width="42" alt="CSS" /> <img src="assets/icons/javascript.svg" width="42" alt="JavaScript" /> | **HTML · CSS · JavaScript** | Interactive educational web project |
-| <img src="assets/icons/python.svg" width="42" alt="Python" /> | **Python** | Beginner learning notes and examples |
-| <img src="assets/icons/dart.svg" width="42" alt="Dart" /> <img src="assets/icons/flutter.svg" width="42" alt="Flutter" /> | **Dart · Flutter** | Planned mobile application concept |
-| <img src="assets/icons/sql-server.svg" width="42" alt="SQL Server" /> | **SQL Server** | Database technology named in the library system project |
-| <img src="assets/icons/git.svg" width="42" alt="Git" /> | **GitHub** | Source repositories and project documentation |
-
-<p align="center"><img src="assets/animated-divider.svg" alt="Animated divider" width="100%" /></p>
-
-## 04 / Selected projects
+## Featured project
 
 <table>
-  <tr><th>Mark</th><th>Project</th><th>Focus</th><th>Status and technology</th></tr>
-  <tr><td><img src="assets/icons/library.svg" width="44" alt="Library system" /></td><td><a href="https://github.com/Dev-shahdAlzubaidi/Library-Management-System-WinForm"><strong>Library Management System</strong></a></td><td>Book search, reservations, issue and return workflows, user and librarian components.</td><td>C# · Windows Forms · SQL Server · three-tier architecture</td></tr>
-  <tr><td><img src="assets/icons/physics.svg" width="44" alt="Physics Lab" /></td><td><a href="https://github.com/Dev-Roya/physics-lab"><strong>Physics Lab</strong></a></td><td>Bilingual interactive learning activities, conceptual circuits, formulas, and quizzes.</td><td>Educational web project; simulations are simplified examples.</td></tr>
-  <tr><td><img src="assets/icons/diary.svg" width="44" alt="My Uni Diary" /></td><td><a href="https://github.com/Dev-Roya/My-Uni-Diary"><strong>My Uni Diary</strong></a></td><td>Planned student workspace for courses, tasks, deadlines, lecture files, and progress.</td><td>Dart · Flutter concept; design and preparation phase.</td></tr>
-  <tr><td><img src="assets/icons/athathi.svg" width="44" alt="ATHATHI" /></td><td><a href="https://github.com/Dev-Roya/ATHATHI"><strong>ATHATHI</strong></a></td><td>Planned desktop system for furniture records and store operations.</td><td>C# · Windows Forms; design phase.</td></tr>
-  <tr><td><img src="assets/icons/python-notes.svg" width="44" alt="Python Basics Notes" /></td><td><a href="https://github.com/Dev-Roya/python-basics-notes"><strong>Python Basics Notes</strong></a></td><td>Beginner explanations, code examples, practice ideas, and a learning roadmap.</td><td>Python learning resource.</td></tr>
+  <tr>
+    <td width="90" bgcolor="#2D205A" align="center"><img src="assets/stickers/library.svg" width="58" alt="Animated library project sticker" /></td>
+    <td bgcolor="#2D205A"><strong><a href="https://github.com/Dev-shahdAlzubaidi/Library-Management-System-WinForm">Library Management System</a></strong><br /><sub>A campus library system for book search, reservations, issue and return workflows, and user and librarian components.</sub><br /><strong>Stack:</strong> C# · Windows Forms · SQL Server · three-tier architecture</td>
+  </tr>
 </table>
 
-## 05 / Featured system
+## Project portfolio
 
-### Library Management System
+| Icon | Project | Focus | Stage / technology |
+|:---:|---|---|---|
+| <img src="assets/stickers/library.svg" width="46" alt="Library system" /> | [**Library Management System**](https://github.com/Dev-shahdAlzubaidi/Library-Management-System-WinForm) | Book search, reservations, issue and return workflows; user and librarian components. | C# · Windows Forms · SQL Server · three-tier architecture |
+| <img src="assets/stickers/atom.svg" width="46" alt="Physics learning project" /> | [**Physics Lab**](https://github.com/Dev-Roya/physics-lab) | Bilingual learning activities, conceptual circuits, formulas, and quizzes. | Educational web project; simplified learning simulations |
+| <img src="assets/stickers/diary.svg" width="46" alt="Student diary concept" /> | [**My Uni Diary**](https://github.com/Dev-Roya/My-Uni-Diary) | Planned student workspace for courses, assignments, deadlines, and lecture files. | Dart · Flutter concept; design and preparation stage |
+| <img src="assets/stickers/furniture.svg" width="46" alt="Furniture management concept" /> | [**ATHATHI**](https://github.com/Dev-Roya/ATHATHI) | Planned desktop system for furniture records and store operations. | C# · Windows Forms; design phase |
+| <img src="assets/stickers/python-notes.svg" width="46" alt="Python notes" /> | [**Python Basics Notes**](https://github.com/Dev-Roya/python-basics-notes) | Beginner explanations, examples, practice ideas, and a learning roadmap. | Python learning resource |
 
-A campus-oriented library system for searching and reserving books and managing issue and return operations. The project description identifies separate user and librarian components, SQL Server, and a three-tier architecture.
+<p align="center"><img src="assets/animated-divider.svg" alt="Glowing violet divider" width="100%" /></p>
 
-<p>
-  <img src="assets/icons/csharp.svg" width="42" alt="C sharp" />
-  <img src="assets/icons/windows-forms.svg" width="42" alt="Windows Forms" />
-  <img src="assets/icons/sql-server.svg" width="42" alt="SQL Server" />
-</p>
+## How I build and learn
 
-[Open the project repository](https://github.com/Dev-shahdAlzubaidi/Library-Management-System-WinForm)
+<table>
+  <tr>
+    <td align="center" bgcolor="#38256E"><img src="assets/stickers/book.svg" width="48" alt="Study" /><br /><strong>01 · Study</strong><br /><sub>Understand the topic and the problem.</sub></td>
+    <td align="center" bgcolor="#38256E"><img src="assets/stickers/lightbulb.svg" width="48" alt="Plan" /><br /><strong>02 · Plan</strong><br /><sub>Organize the idea into clear parts.</sub></td>
+    <td align="center" bgcolor="#38256E"><img src="assets/stickers/laptop.svg" width="48" alt="Build" /><br /><strong>03 · Build</strong><br /><sub>Create and document a first version.</sub></td>
+    <td align="center" bgcolor="#38256E"><img src="assets/stickers/atom.svg" width="48" alt="Improve" /><br /><strong>04 · Improve</strong><br /><sub>Review the result and refine it.</sub></td>
+  </tr>
+</table>
 
-## 06 / Academic roadmap
-
-The roadmap records areas for continued practice rather than completed coursework: strengthen programming fundamentals, build small testable applications, explore database design and web accessibility, and document each project's scope and stage.
-
-See [the detailed project index](PROJECTS.md) and [learning roadmap](docs/learning-roadmap.md).
-
-## 07 / CV and links
+## Profile resources
 
 - [English CV](RESUME.md)
 - [Project index](PROJECTS.md)
-- [Academic profile notes](docs/academic-profile.md)
-- [GitHub account](https://github.com/Dev-shahdAlzubaidi)
+- [Academic roadmap](docs/learning-roadmap.md)
+- [Visual design notes](docs/design-system.md)
+- [GitHub profile](https://github.com/Dev-shahdAlzubaidi)
 
-<p align="center"><img src="assets/animated-divider.svg" alt="Animated violet, blue, and gold divider" width="100%" /></p>
-<p align="center"><sub>Study with purpose · Build with clarity · Grow through practice</sub></p>
+<p align="center"><sub>Curiosity in study · Care in design · Progress through practice</sub></p>
+
+## Languages and tools
+
+<p align="center"><img src="https://skillicons.dev/icons?i=cs,html,css,js,python,dart,flutter&theme=dark" alt="C sharp, HTML, CSS, JavaScript, Python, Dart, and Flutter logos" /></p>
+<p align="center"><img src="https://img.shields.io/badge/SQL%20Server-4C3A83?style=for-the-badge&logo=microsoftsqlserver&logoColor=E8E1FF" alt="SQL Server" /></p>
