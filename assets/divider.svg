@@ -1,4 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 20" role="img" aria-label="Violet and muted gold divider">
-<defs><linearGradient id="line" x1="0" x2="1"><stop stop-color="#6652A3" stop-opacity="0"/><stop offset=".3" stop-color="#6652A3" stop-opacity=".7"/><stop offset=".5" stop-color="#C8A96B" stop-opacity=".85"/><stop offset=".72" stop-color="#6652A3" stop-opacity=".7"/><stop offset="1" stop-color="#6652A3" stop-opacity="0"/></linearGradient></defs>
-<path d="M20 10H1180" stroke="url(#line)" stroke-width="2" stroke-linecap="round"/><circle cx="600" cy="10" r="3" fill="#C8A96B"/>
-</svg>

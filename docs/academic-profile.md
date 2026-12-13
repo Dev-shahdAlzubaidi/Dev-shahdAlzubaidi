@@ -2,11 +2,11 @@
 
 ## Profile
 
-Eng-shahdAlzubaidi is an Information Technology student interested in web development, mobile application ideas, and digital learning tools. The portfolio brings together software projects, student-oriented concepts, and learning resources.
+Eng-shahdAlzubaidi is an Information Technology student interested in software development, web and mobile ideas, and academic tools. The public portfolio features Shahd's campus library management system and learning interests.
 
 ## Visual identity
 
-The design uses a controlled violet and navy gradient, lavender and calm blue accents, and a small muted-gold highlight. Pink and playful decorative styling are excluded. See the [design system](design-system.md) for the palette.
+The profile follows an animated academic layout with violet, blue, and muted-gold accents. Pink is excluded. See the [design system](design-system.md) for the palette and asset notes.
 
 ## Profile links
 

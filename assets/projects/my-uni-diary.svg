@@ -1,9 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 184" role="img" aria-labelledby="title desc">
-<title id="title">My Uni Diary</title><desc id="desc">A planned student workspace for courses, assignments, deadlines, and lecture files. Dart and Flutter concept in design and preparation.</desc>
-<defs><linearGradient id="card" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#202B43"/><stop offset="1" stop-color="#51477D"/></linearGradient><linearGradient id="accent" x2="0" y2="1"><stop stop-color="#B7A9D8"/><stop offset="1" stop-color="#C8A96B"/></linearGradient></defs>
-<rect x="3" y="3" width="1194" height="178" rx="22" fill="url(#card)" stroke="#9B8AC7" stroke-opacity=".62" stroke-width="1.5"/><rect x="4" y="20" width="4" height="144" rx="2" fill="url(#accent)"/>
-<circle cx="102" cy="92" r="51" fill="#182238" fill-opacity=".5" stroke="#AFA2D7" stroke-opacity=".55"/>
-<rect x="76" y="58" width="52" height="65" rx="7" fill="none" stroke="#DCD5ED" stroke-width="2.8"/><path d="M76 76h52M88 53v12m28-12v12m-28 24h12m-12 11h25m-25 11h17" fill="none" stroke="#C8A96B" stroke-width="2.4" stroke-linecap="round"/>
-<text x="190" y="72" fill="#F2F0F7" font-family="Montserrat,Arial,sans-serif" font-size="31" font-weight="700">My Uni Diary</text><text x="190" y="108" fill="#D7D2E4" font-family="Montserrat,Arial,sans-serif" font-size="17">Student planner concept for courses, tasks and deadlines</text><text x="190" y="143" fill="#B7C4D8" font-family="Montserrat,Arial,sans-serif" font-size="13" font-weight="600" letter-spacing="1">DART · FLUTTER · DESIGN AND PREPARATION STAGE</text>
-<rect x="1005" y="75" width="150" height="34" rx="17" fill="#C8A96B" fill-opacity=".12" stroke="#C8A96B" stroke-opacity=".72"/><text x="1080" y="97" text-anchor="middle" fill="#E1D0A7" font-family="Montserrat,Arial,sans-serif" font-size="12" font-weight="600" letter-spacing="1">CONCEPT</text>
-</svg>

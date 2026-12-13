@@ -20,7 +20,7 @@ Improve semantic HTML, responsive CSS, keyboard navigation, readable contrast, a
 
 ## Mobile application planning
 
-For My Uni Diary, validate the course, assignment, deadline, and file workflows before presenting the concept as a completed application.
+For student applications, validate course, assignment, deadline, and file workflows before presenting a concept as a completed application.
 
 ## Documentation
 
