@@ -3,13 +3,13 @@
 </div>
 
 <p align="center">
-  <a href="https://github.com/Dev-shahdAlzubaidi/Library-Management-System-WinForm"><img src="https://img.shields.io/badge/Featured%20Project-Library%20Management%20System-7568c8?style=for-the-badge&logo=github&logoColor=white" alt="Featured project: Library Management System" /></a>
-  <img src="https://img.shields.io/badge/Focus-Information%20Technology-4b9eae?style=for-the-badge" alt="Focus: Information Technology" />
-  <img src="https://img.shields.io/badge/Status-Student%20%7C%20Level%203-b39450?style=for-the-badge" alt="Level 3 student" />
+  <a href="https://github.com/Dev-shahdAlzubaidi/Library-Management-System-WinForm"><img src="https://img.shields.io/badge/Featured%20Project-Library%20Management%20System-6D28D9?style=for-the-badge&logo=github&logoColor=white" alt="Featured project: Library Management System" /></a>
+  <img src="https://img.shields.io/badge/Focus-Information%20Technology-2563EB?style=for-the-badge" alt="Focus: Information Technology" />
+  <img src="https://img.shields.io/badge/Status-Student%20%7C%20Level%203-B45309?style=for-the-badge" alt="Level 3 student" />
 </p>
 
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com/?font=Quicksand&weight=700&size=22&duration=3200&pause=900&color=7C6CF2&center=true&vCenter=true&width=760&lines=Hello%2C+I%27m+Shahd+AlZubaidi;Information+Technology+Student;Applications+%26+Artificial+Intelligence;Learning%2C+building%2C+and+growing" alt="Hello, I'm Shahd AlZubaidi — Information Technology Student" />
+  <img src="https://readme-typing-svg.demolab.com/?font=Quicksand&weight=700&size=22&duration=3200&pause=900&color=A78BFA&center=true&vCenter=true&width=760&lines=Hello%2C+I%27m+Shahd+AlZubaidi;Information+Technology+Student;Applications+%26+Artificial+Intelligence;Learning%2C+building%2C+and+growing" alt="Hello, I'm Shahd AlZubaidi — Information Technology Student" />
 </div>
 
 <p align="center"><img src="assets/shahd-constellation.svg" alt="Shahd's animated academic technology orbit" width="100%" /></p>
@@ -127,9 +127,9 @@ GitHub's profile page shows my public repositories and native contribution activ
   <summary>A note from Shahd AlZubaidi</summary>
   <p>I believe useful projects grow through curiosity, practice, and thoughtful iteration.</p>
   <p>
-    <img src="https://img.shields.io/badge/Keep-Learning-7568c8?style=flat-square" alt="Keep learning" />
-    <img src="https://img.shields.io/badge/Keep-Building-4b9eae?style=flat-square" alt="Keep building" />
-    <img src="https://img.shields.io/badge/Stay-Curious-b39450?style=flat-square" alt="Stay curious" />
+    <img src="https://img.shields.io/badge/Keep-Learning-6D28D9?style=flat-square" alt="Keep learning" />
+    <img src="https://img.shields.io/badge/Keep-Building-2563EB?style=flat-square" alt="Keep building" />
+    <img src="https://img.shields.io/badge/Stay-Curious-B45309?style=flat-square" alt="Stay curious" />
   </p>
 </details>
 
