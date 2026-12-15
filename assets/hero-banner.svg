@@ -1,38 +1,53 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
   <title id="title">Shahd Alzubaidi — Information Technology</title>
-  <desc id="desc">A dark technical banner with an isometric digital core, connected orbital paths, and the name Shahd Alzubaidi.</desc>
+  <desc id="desc">A violet academic technology banner with a faceted digital core, three softly moving orbital spheres, and the name Shahd Alzubaidi.</desc>
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#050811"/><stop offset="1" stop-color="#0D1526"/></linearGradient>
-    <linearGradient id="edge" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#10B981"/><stop offset=".52" stop-color="#06B6D4"/><stop offset="1" stop-color="#8B5CF6"/></linearGradient>
-    <linearGradient id="faceA" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#182A3F"/><stop offset="1" stop-color="#101827"/></linearGradient>
-    <radialGradient id="glow"><stop stop-color="#06B6D4" stop-opacity=".35"/><stop offset="1" stop-color="#06B6D4" stop-opacity="0"/></radialGradient>
-    <filter id="soft"><feGaussianBlur stdDeviation="18"/></filter>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#080714"/><stop offset=".52" stop-color="#15102F"/><stop offset="1" stop-color="#211744"/></linearGradient>
+    <linearGradient id="edge" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#8B5CF6"/><stop offset=".48" stop-color="#6366F1"/><stop offset=".78" stop-color="#06B6D4"/><stop offset="1" stop-color="#8B5CF6"/></linearGradient>
+    <linearGradient id="faceA" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#30205B"/><stop offset="1" stop-color="#16152F"/></linearGradient>
+    <radialGradient id="glow"><stop stop-color="#8B5CF6" stop-opacity=".48"/><stop offset=".62" stop-color="#6366F1" stop-opacity=".17"/><stop offset="1" stop-color="#6366F1" stop-opacity="0"/></radialGradient>
+    <radialGradient id="orbViolet" cx="32%" cy="28%"><stop stop-color="#F1E9FF"/><stop offset=".2" stop-color="#C4A7FF"/><stop offset=".62" stop-color="#8B5CF6"/><stop offset="1" stop-color="#4C2A9B"/></radialGradient>
+    <radialGradient id="orbCyan" cx="32%" cy="28%"><stop stop-color="#E4FDFF"/><stop offset=".22" stop-color="#A5F3FC"/><stop offset=".68" stop-color="#06B6D4"/><stop offset="1" stop-color="#155E75"/></radialGradient>
+    <radialGradient id="orbIndigo" cx="32%" cy="28%"><stop stop-color="#EEF0FF"/><stop offset=".2" stop-color="#A5B4FC"/><stop offset=".66" stop-color="#6366F1"/><stop offset="1" stop-color="#3730A3"/></radialGradient>
+    <filter id="soft"><feGaussianBlur stdDeviation="20"/></filter>
   </defs>
   <rect width="1200" height="360" rx="28" fill="url(#bg)"/>
-  <path d="M20 84V24h1160v60M20 276v60h1160v-60" fill="none" stroke="#26334A" stroke-width="1"/>
-  <path d="M45 303H410M45 312H285M790 43h350M928 52h212" stroke="#233149" stroke-width="1"/>
-  <circle cx="875" cy="176" r="168" fill="url(#glow)" filter="url(#soft)"/>
-  <g fill="none" stroke="#33415A" stroke-width="1.2" opacity=".7">
+  <path d="M20 84V24h1160v60M20 276v60h1160v-60" fill="none" stroke="#514070" stroke-opacity=".7" stroke-width="1"/>
+  <path d="M45 303H410M45 312H285M790 43h350M928 52h212" stroke="#3A3058" stroke-width="1"/>
+  <circle cx="875" cy="176" r="178" fill="url(#glow)" filter="url(#soft)"/>
+  <g fill="none" stroke="#716293" stroke-width="1.2" opacity=".62">
     <ellipse cx="880" cy="178" rx="205" ry="76" transform="rotate(-25 880 178)"/>
     <ellipse cx="880" cy="178" rx="205" ry="76" transform="rotate(35 880 178)"/>
     <path d="M698 93 880 178 1062 93M698 263l182-85 182 85"/>
-    <path d="M790 74v208m90-247v286m90-247v208" opacity=".55"/>
+    <path d="M790 74v208m90-247v286m90-247v208" opacity=".5"/>
   </g>
   <g stroke="url(#edge)" stroke-width="2" fill="none">
     <path d="M804 159 880 115l76 44v87l-76 44-76-44z"/>
     <path d="m804 159 76 44 76-44m-76 44v87"/>
   </g>
-  <path d="m880 115 76 44-76 44-76-44z" fill="url(#faceA)" stroke="#06B6D4" stroke-opacity=".65"/>
-  <path d="m804 159 76 44v87l-76-44z" fill="#0B1726" stroke="#10B981" stroke-opacity=".7"/>
-  <path d="m956 159-76 44v87l76-44z" fill="#11152A" stroke="#8B5CF6" stroke-opacity=".7"/>
-  <circle cx="880" cy="203" r="20" fill="#0D1526" stroke="url(#edge)" stroke-width="2"/>
-  <circle cx="880" cy="203" r="7" fill="#06B6D4"><animate attributeName="r" values="6;9;6" dur="4s" repeatCount="indefinite"/></circle>
-  <g fill="#F8FAFC"><circle cx="748" cy="132" r="4"/><circle cx="1017" cy="210" r="4"/><circle cx="911" cy="54" r="3"/></g>
+  <path d="m880 115 76 44-76 44-76-44z" fill="url(#faceA)" stroke="#A78BFA" stroke-opacity=".85"/>
+  <path d="m804 159 76 44v87l-76-44z" fill="#17132E" stroke="#8B5CF6" stroke-opacity=".8"/>
+  <path d="m956 159-76 44v87l76-44z" fill="#17172F" stroke="#6366F1" stroke-opacity=".85"/>
+  <circle cx="880" cy="203" r="23" fill="#17132E" stroke="url(#edge)" stroke-width="2"/>
+  <circle cx="880" cy="203" r="7" fill="#C4B5FD"><animate attributeName="r" values="6;9;6" dur="4s" repeatCount="indefinite"/><animate attributeName="opacity" values=".65;1;.65" dur="4s" repeatCount="indefinite"/></circle>
+  <g>
+    <circle r="8" fill="url(#orbViolet)"/><circle cx="-2.5" cy="-2.5" r="2" fill="#FFFFFF" opacity=".72"/>
+    <animateMotion path="M 748 157 C 782 80, 951 59, 1021 123 C 1085 182, 995 259, 883 273 C 790 284, 710 224, 748 157 Z" dur="16s" begin="0s" repeatCount="indefinite"/>
+  </g>
+  <g>
+    <circle r="6.5" fill="url(#orbCyan)"/><circle cx="-2" cy="-2" r="1.7" fill="#FFFFFF" opacity=".76"/>
+    <animateMotion path="M 748 157 C 782 80, 951 59, 1021 123 C 1085 182, 995 259, 883 273 C 790 284, 710 224, 748 157 Z" dur="16s" begin="-5.3s" repeatCount="indefinite"/>
+  </g>
+  <g>
+    <circle r="5.5" fill="url(#orbIndigo)"/><circle cx="-1.8" cy="-1.8" r="1.5" fill="#FFFFFF" opacity=".78"/>
+    <animateMotion path="M 748 157 C 782 80, 951 59, 1021 123 C 1085 182, 995 259, 883 273 C 790 284, 710 224, 748 157 Z" dur="16s" begin="-10.6s" repeatCount="indefinite"/>
+  </g>
+  <g fill="#EDE9FE"><circle cx="748" cy="132" r="3"/><circle cx="1017" cy="210" r="3"/><circle cx="911" cy="54" r="2.5"/></g>
   <g font-family="'Segoe UI',Arial,sans-serif">
-    <text x="72" y="122" fill="#94A3B8" font-size="14" letter-spacing="4">INFORMATION TECHNOLOGY · ACADEMIC PORTFOLIO</text>
+    <text x="72" y="122" fill="#C4B5FD" font-size="14" letter-spacing="4">INFORMATION TECHNOLOGY · ACADEMIC PORTFOLIO</text>
     <text x="68" y="190" fill="#F8FAFC" font-size="52" font-weight="700" letter-spacing="1">Shahd Alzubaidi</text>
     <path d="M72 214h82" stroke="url(#edge)" stroke-width="3"/>
-    <text x="72" y="250" fill="#C3CDDC" font-size="18">Software projects, learning systems, and thoughtful interfaces.</text>
-    <text x="72" y="298" fill="#94A3B8" font-size="12" letter-spacing="2">LEARN  /  BUILD  /  REFINE</text>
+    <text x="72" y="250" fill="#E2DDF1" font-size="18">Software projects, learning systems, and thoughtful interfaces.</text>
+    <text x="72" y="298" fill="#B6AACF" font-size="12" letter-spacing="2">LEARN  /  BUILD  /  REFINE</text>
   </g>
 </svg>
