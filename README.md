@@ -39,6 +39,8 @@ I am an Information Technology student interested in application development, ar
 - CSS
 - JavaScript
 
+<p align="center"><img src="assets/shahd-study-flow.svg" alt="Animated study technology diagram: Dart, Python, HTML, CSS, and JavaScript" width="100%" /></p>
+
 ## Areas of Interest | مجالات الاهتمام
 
 - Application development.

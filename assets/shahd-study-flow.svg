@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="236" viewBox="0 0 1200 236" role="img" aria-labelledby="title desc">
+  <title id="title">Technologies in Shahd's studies</title>
+  <desc id="desc">An animated violet-blue flow connects the five technologies Shahd studies: Dart, Python, HTML, CSS, and JavaScript.</desc>
+  <defs>
+    <linearGradient id="flowBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#160B35"/>
+      <stop offset="0.55" stop-color="#24105A"/>
+      <stop offset="1" stop-color="#123C82"/>
+    </linearGradient>
+    <linearGradient id="flowTrack" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#A855F7"/>
+      <stop offset="0.28" stop-color="#3B82F6"/>
+      <stop offset="0.55" stop-color="#22D3EE"/>
+      <stop offset="0.78" stop-color="#FBBF24"/>
+      <stop offset="1" stop-color="#F59E0B"/>
+    </linearGradient>
+    <radialGradient id="pulseGlow">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="1"/>
+      <stop offset="0.35" stop-color="#FBBF24" stop-opacity=".95"/>
+      <stop offset="1" stop-color="#FBBF24" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="pulseBlur" x="-100%" y="-100%" width="300%" height="300%">
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <rect x="1" y="1" width="1198" height="234" rx="24" fill="url(#flowBg)" stroke="#7C3AED" stroke-opacity=".82" stroke-width="2"/>
+  <text x="38" y="39" fill="#FFFFFF" font-family="Arial,sans-serif" font-size="19" font-weight="800" letter-spacing="1.8">TECHNOLOGIES IN MY STUDIES</text>
+  <text x="38" y="62" fill="#E9D5FF" font-family="Arial,sans-serif" font-size="12">Dart · Python · HTML · CSS · JavaScript</text>
+
+  <line x1="140" y1="82" x2="1060" y2="82" stroke="#38235F" stroke-width="7" stroke-linecap="round"/>
+  <line x1="140" y1="82" x2="1060" y2="82" stroke="url(#flowTrack)" stroke-width="2.5" stroke-dasharray="8 8" stroke-linecap="round" opacity=".95">
+    <animate attributeName="stroke-dashoffset" from="0" to="-96" dur="3s" repeatCount="indefinite"/>
+  </line>
+  <line x1="140" y1="82" x2="140" y2="94" stroke="#A855F7" stroke-width="2"/>
+  <line x1="370" y1="82" x2="370" y2="94" stroke="#3B82F6" stroke-width="2"/>
+  <line x1="600" y1="82" x2="600" y2="94" stroke="#22D3EE" stroke-width="2"/>
+  <line x1="830" y1="82" x2="830" y2="94" stroke="#FBBF24" stroke-width="2"/>
+  <line x1="1060" y1="82" x2="1060" y2="94" stroke="#F59E0B" stroke-width="2"/>
+  <circle r="12" fill="url(#pulseGlow)" filter="url(#pulseBlur)">
+    <animateMotion dur="7s" repeatCount="indefinite" path="M140 82 H1060"/>
+  </circle>
+  <circle r="3.5" fill="#FFFFFF" filter="url(#pulseBlur)">
+    <animateMotion dur="7s" repeatCount="indefinite" path="M140 82 H1060"/>
+  </circle>
+
+  <g transform="translate(48 94)">
+    <rect width="184" height="98" rx="18" fill="#211447" stroke="#A855F7" stroke-width="2"/>
+    <circle cx="22" cy="23" r="5" fill="#A855F7"><animate attributeName="opacity" values=".45;1;.45" dur="2s" repeatCount="indefinite"/></circle>
+    <text x="92" y="57" text-anchor="middle" fill="#FFFFFF" font-family="Arial,sans-serif" font-size="22" font-weight="800">Dart</text>
+    <text x="92" y="79" text-anchor="middle" fill="#E9D5FF" font-family="Arial,sans-serif" font-size="11" letter-spacing="1">PROGRAMMING</text>
+  </g>
+  <g transform="translate(278 94)">
+    <rect width="184" height="98" rx="18" fill="#171849" stroke="#3B82F6" stroke-width="2"/>
+    <circle cx="22" cy="23" r="5" fill="#3B82F6"><animate attributeName="opacity" values=".45;1;.45" dur="2s" begin="-.4s" repeatCount="indefinite"/></circle>
+    <text x="92" y="57" text-anchor="middle" fill="#FFFFFF" font-family="Arial,sans-serif" font-size="22" font-weight="800">Python</text>
+    <text x="92" y="79" text-anchor="middle" fill="#DBEAFE" font-family="Arial,sans-serif" font-size="11" letter-spacing="1">PROGRAMMING</text>
+  </g>
+  <g transform="translate(508 94)">
+    <rect width="184" height="98" rx="18" fill="#151943" stroke="#22D3EE" stroke-width="2"/>
+    <circle cx="22" cy="23" r="5" fill="#22D3EE"><animate attributeName="opacity" values=".45;1;.45" dur="2s" begin="-.8s" repeatCount="indefinite"/></circle>
+    <text x="92" y="57" text-anchor="middle" fill="#FFFFFF" font-family="Arial,sans-serif" font-size="22" font-weight="800">HTML</text>
+    <text x="92" y="79" text-anchor="middle" fill="#CFFAFE" font-family="Arial,sans-serif" font-size="11" letter-spacing="1">MARKUP</text>
+  </g>
+  <g transform="translate(738 94)">
+    <rect width="184" height="98" rx="18" fill="#1A1744" stroke="#FBBF24" stroke-width="2"/>
+    <circle cx="22" cy="23" r="5" fill="#FBBF24"><animate attributeName="opacity" values=".45;1;.45" dur="2s" begin="-1.2s" repeatCount="indefinite"/></circle>
+    <text x="92" y="57" text-anchor="middle" fill="#FFFFFF" font-family="Arial,sans-serif" font-size="22" font-weight="800">CSS</text>
+    <text x="92" y="79" text-anchor="middle" fill="#FEF3C7" font-family="Arial,sans-serif" font-size="11" letter-spacing="1">STYLING</text>
+  </g>
+  <g transform="translate(968 94)">
+    <rect width="184" height="98" rx="18" fill="#21143A" stroke="#F59E0B" stroke-width="2"/>
+    <circle cx="22" cy="23" r="5" fill="#F59E0B"><animate attributeName="opacity" values=".45;1;.45" dur="2s" begin="-1.6s" repeatCount="indefinite"/></circle>
+    <text x="92" y="57" text-anchor="middle" fill="#FFFFFF" font-family="Arial,sans-serif" font-size="18" font-weight="800">JavaScript</text>
+    <text x="92" y="79" text-anchor="middle" fill="#FFEDD5" font-family="Arial,sans-serif" font-size="11" letter-spacing="1">PROGRAMMING</text>
+  </g>
+</svg>

@@ -2,15 +2,15 @@
 
 ## Direction
 
-An animated academic profile with the same section rhythm as the selected reference, customized for Shahd. The palette now uses vivid violet and blue gradients with richer gold highlights and stronger contrast, while keeping text legible on dark artwork. Pink is excluded.
+An animated academic profile with the same section rhythm as the selected reference, customized for Shahd. The palette uses vivid violet and blue gradients with rich gold highlights and strong contrast. The top banner has a slightly darker gradient while retaining its saturation. Pink is excluded.
 
 ## Palette
 
 | Role | Color | Hex |
 |---|---|---|
-| Banner gradient | Deep violet | `#2D0B69` |
-| Banner gradient | Vivid violet | `#5131C6` |
-| Banner gradient | Royal blue | `#1556B5` |
+| Banner gradient | Deep violet | `#290861` |
+| Banner gradient | Vivid violet | `#4826AE` |
+| Banner gradient | Royal blue | `#124A9C` |
 | Panel base | Deep violet | `#160B35` |
 | Main accent | Vivid violet | `#A855F7` |
 | Supporting accent | Electric cyan | `#22D3EE` |
@@ -21,11 +21,11 @@ An animated academic profile with the same section rhythm as the selected refere
 
 ## Motion and assets
 
-The banner, orbit, signals, stickers, and closing signature use self-contained SVG motion. The palette uses brighter orbital paths, glowing markers, saturated sticker borders, and readable light text. The profile links only to Shahd-owned public project repositories.
+The banner, orbit, signals, stickers, closing signature, and study technology flow use self-contained SVG motion. The study-flow diagram connects the five technologies Shahd listed: Dart, Python, HTML, CSS, and JavaScript. It does not add technologies from the reference profile. The palette uses bright orbital paths, glowing markers, saturated sticker borders, and readable light text.
 
 ## Section order
 
-Banner, badges, typing greeting, orbit, About Me, profile signals, interest stickers, featured project, toolkit, project portfolio, work steps, direction, expandable note, GitHub links, closing graphic, and technology logos.
+Banner, badges, typing greeting, orbit, About Me, profile signals, education, technical skills with animated study flow, areas of interest, featured project, toolkit, project portfolio, work steps, career direction, expandable note, GitHub links, closing graphic, and technology logos.
 
 ## GitHub display behavior
 
