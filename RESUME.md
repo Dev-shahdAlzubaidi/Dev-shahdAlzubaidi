@@ -1,6 +1,6 @@
-<p align="center"><img src="assets/shahd-banner.svg" alt="Shahd — Information Technology Student" width="100%"></p>
+<p align="center"><img src="assets/hero-banner.svg" alt="Shahd Alzubaidi — Information Technology student" width="100%"></p>
 
-# Eng-shahdAlzubaidi
+# Shahd Alzubaidi
 
 **Information Technology Student · Software and Application Development**
 
