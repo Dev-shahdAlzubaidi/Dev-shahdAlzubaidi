@@ -90,6 +90,7 @@ A campus library application for searching and reserving books, and managing iss
 ## Current Toolkit
 
 Dart, Python, HTML, CSS, and JavaScript are the technical skills listed above. C#, Windows Forms, SQL Server, and the three-tier architecture describe the featured library project.
+The earlier profile also noted Flutter as a technology to explore; it is not presented here as a current technical skill.
 
 ## Project Portfolio
 
@@ -116,7 +117,7 @@ My goal is to develop my knowledge and skills in Information Technology, gain pr
 
 ## Career Direction
 
-I am continuing my Information Technology studies and developing my programming and academic skills through learning and practical projects. My current goal is to gain experience while exploring applications, artificial intelligence, and useful digital solutions.
+I am continuing my Information Technology studies and developing my programming and academic skills through learning and practical projects. My current goal is to gain experience while exploring applications, artificial intelligence, and useful digital solutions. I also plan to strengthen my C# and database skills while exploring web and mobile tools for learning and student life.
 
 ## GitHub Activity
 
