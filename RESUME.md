@@ -1,28 +1,49 @@
-<p align="center"><img src="assets/hero-banner.svg" alt="Shahd Alzubaidi — Information Technology student" width="100%"></p>
+<p align="center"><img src="assets/shahd-banner.svg" alt="Shahd AlZubaidi — Information Technology Student" width="100%"></p>
 
-# Shahd Alzubaidi
+# Shahd AlZubaidi
 
-**Information Technology Student · Software and Application Development**
+**طالبة تقنية معلومات | Information Technology Student**
 
-[GitHub profile](https://github.com/Dev-shahdAlzubaidi) · [Public project](https://github.com/Dev-shahdAlzubaidi/Library-Management-System-WinForm) · [Project index](PROJECTS.md)
+[GitHub profile](https://github.com/Dev-shahdAlzubaidi) · [Featured project](https://github.com/Dev-shahdAlzubaidi/Library-Management-System-WinForm) · [Project index](PROJECTS.md)
 
-## Profile
+## Personal Profile | نبذة شخصية
 
-Information Technology student interested in practical software development, organized data, and clear user experiences. Shahd's public project is a campus library management system built with C#, Windows Forms, and SQL Server.
+طالبة تقنية معلومات مهتمة بتطوير التطبيقات والذكاء الاصطناعي وتصميم المشاريع التقنية، وأسعى إلى تطوير مهاراتي البرمجية والأكاديمية وبناء حلول تقنية مبتكرة.
 
-## Education
+An Information Technology student interested in application development, artificial intelligence, and designing technology projects. I aim to develop programming and academic skills and build innovative digital solutions.
 
-**Information Technology studies** — in progress.
+## Education | التعليم
 
-## Technologies and learning interests
-
-| Area | Context |
+| Field | Details |
 |---|---|
-| C# · Windows Forms · SQL Server | Used in the public Library Management System project. |
-| Three-tier architecture | Architecture named in the library project's description. |
-| HTML · CSS · JavaScript · Python · Dart · Flutter | Technologies Shahd has identified as areas of practice and learning. |
+| University | جامعة الجزيرة |
+| College | كلية العلوم والهندسة · College of Science and Engineering |
+| Major | تقنية المعلومات · Information Technology |
+| Study level | المستوى الثالث · Level 3 |
 
-## Selected project
+## Technical Skills | المهارات التقنية
+
+- Dart
+- Python
+- HTML
+- CSS
+- JavaScript
+
+## Areas of Interest | مجالات الاهتمام
+
+- Application development.
+- Artificial intelligence.
+- Designing and developing technology projects.
+- Programming and learning modern technologies.
+- Web and mobile development, academic tools, and clear interfaces.
+
+## Career Goal | الهدف المهني
+
+تطوير المعرفة والمهارات في مجال تقنية المعلومات، واكتساب الخبرة العملية من خلال تنفيذ المشاريع التقنية والمساهمة في ابتكار حلول رقمية مفيدة.
+
+Develop knowledge and skills in Information Technology, gain practical experience through technology projects, and contribute to useful digital solutions.
+
+## Selected Project | المشروع المختار
 
 ### Library Management System
 
@@ -33,15 +54,12 @@ A campus library application for searching and reserving books, and managing iss
 - **Architecture:** Three-tier architecture.
 - **Repository:** [Library-Management-System-WinForm](https://github.com/Dev-shahdAlzubaidi/Library-Management-System-WinForm)
 
-## Interests
+## Learning Approach
 
-Web and mobile development, academic tools, student productivity, visual clarity, and learning through practical projects.
+Learning is ongoing through academic study and practical projects. This profile lists current skills and interests without claiming qualifications or levels of mastery that have not been stated.
 
-## Contact
+## Academic Profile Links
 
-- **GitHub:** [github.com/Dev-shahdAlzubaidi](https://github.com/Dev-shahdAlzubaidi)
-
-## Languages and technologies
-
-<p align="center"><img src="https://skillicons.dev/icons?i=cs,html,css,js,python,dart,flutter&theme=light" alt="C sharp, HTML, CSS, JavaScript, Python, Dart, and Flutter logos"></p>
-<p align="center"><img src="https://img.shields.io/badge/SQL%20Server-B39450?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" alt="SQL Server"></p>
+- [GitHub profile](https://github.com/Dev-shahdAlzubaidi)
+- [Project portfolio](PROJECTS.md)
+- [Profile README](README.md)

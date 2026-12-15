@@ -1,6 +1,6 @@
 # Project Portfolio
 
-This index features Shahd's publicly accessible project repository.
+This index features Shahd AlZubaidi's publicly accessible project repository.
 
 | Project | Focus | Technologies | Repository |
 |---|---|---|---|
@@ -8,4 +8,12 @@ This index features Shahd's publicly accessible project repository.
 
 ## Technology context
 
-The library system's repository describes its implementation with C#, Windows Forms, SQL Server, and a three-tier architecture. The profile also lists HTML, CSS, JavaScript, Python, Dart, and Flutter as technologies Shahd is exploring.
+The library system's repository describes its implementation with C#, Windows Forms, SQL Server, and a three-tier architecture. Shahd lists Dart, Python, HTML, CSS, and JavaScript as technical skills in the academic profile.
+
+## Areas of interest
+
+Application development, artificial intelligence, technology project design, programming, and learning modern technologies. The profile also notes interest in web and mobile development, academic tools, and clear interfaces.
+
+## Project documentation
+
+The project repository contains its own description and implementation files. This index links to the existing project and does not claim additional projects or features.
