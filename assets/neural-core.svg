@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 300" role="img" aria-labelledby="title desc">
+  <title id="title">Connected digital core</title>
+  <desc id="desc">A calm geometric core with three connected orbital paths.</desc>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#050811"/><stop offset="1" stop-color="#0D1526"/></linearGradient>
+    <linearGradient id="line"><stop stop-color="#10B981"/><stop offset=".5" stop-color="#06B6D4"/><stop offset="1" stop-color="#8B5CF6"/></linearGradient>
+    <radialGradient id="core"><stop stop-color="#06B6D4" stop-opacity=".4"/><stop offset="1" stop-color="#06B6D4" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="900" height="300" rx="24" fill="url(#bg)"/>
+  <path d="M28 45h150M722 255h150M40 260h90M770 42h90" stroke="#26334A"/>
+  <circle cx="450" cy="150" r="132" fill="url(#core)"/>
+  <g fill="none" stroke="#34435D" stroke-width="1.2">
+    <ellipse cx="450" cy="150" rx="270" ry="70" transform="rotate(-17 450 150)"/>
+    <ellipse cx="450" cy="150" rx="270" ry="70" transform="rotate(17 450 150)"/>
+    <ellipse cx="450" cy="150" rx="160" ry="115"/>
+  </g>
+  <g fill="none" stroke="url(#line)" stroke-width="2">
+    <path d="m450 84 58 33v66l-58 33-58-33v-66z"/>
+    <path d="m392 117 58 33 58-33m-58 33v66"/>
+  </g>
+  <path d="m450 84 58 33-58 33-58-33z" fill="#14243A" stroke="#06B6D4" stroke-opacity=".7"/>
+  <path d="m392 117 58 33v66l-58-33z" fill="#0E1B28" stroke="#10B981" stroke-opacity=".7"/>
+  <path d="m508 117-58 33v66l58-33z" fill="#17172B" stroke="#8B5CF6" stroke-opacity=".7"/>
+  <circle cx="450" cy="150" r="10" fill="#06B6D4"><animate attributeName="opacity" values=".65;1;.65" dur="3.5s" repeatCount="indefinite"/></circle>
+  <g fill="#F8FAFC"><circle cx="210" cy="104" r="4"/><circle cx="670" cy="196" r="4"/><circle cx="450" cy="35" r="3"/><circle cx="450" cy="265" r="3"/></g>
+  <g stroke="#58677E" stroke-width="1"><path d="M210 104 392 117M670 196 508 183M450 35v49M450 216v49"/></g>
+  <g font-family="'Segoe UI',Arial,sans-serif" fill="#94A3B8" font-size="12" letter-spacing="2">
+    <text x="55" y="153">IDEA</text><text x="790" y="153">BUILD</text><text x="430" y="28">LEARN</text>
+  </g>
+</svg>
